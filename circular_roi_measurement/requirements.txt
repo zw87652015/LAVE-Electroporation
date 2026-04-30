@@ -1,0 +1,8 @@
+PyQt6
+numpy
+opencv-python
+tifffile
+natsort
+pandas
+matplotlib
+scikit-image

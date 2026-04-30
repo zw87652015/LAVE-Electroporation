@@ -1,0 +1,20 @@
+# RawTools Dependencies
+# Sony ARW Batch Export Tool for Academic Light Measurement
+
+# Core raw image processing
+rawpy>=0.18.0
+
+# TIFF file handling
+tifffile>=2023.7.18
+
+# Scientific computing
+numpy>=1.24.0
+
+# PyQt6 GUI framework
+PyQt6>=6.5.0
+
+# Optional: EXIF data handling (fallback if exiftool not available)
+piexif>=1.1.3
+
+# Optional: Progress bar enhancement
+tqdm>=4.65.0

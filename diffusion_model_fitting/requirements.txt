@@ -1,0 +1,8 @@
+PyQt6>=6.6.0
+numpy>=1.24.0
+scipy>=1.11.0
+tifffile>=2023.7.0
+opencv-python>=4.8.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+exifread>=3.0.0
